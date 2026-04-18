@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-npm)",
+      "Bash(npx create-next-app@latest smart-click-analyzer --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-npm)",
+      "Bash(cp -r smart-click-analyzer/* .)",
+      "Bash(cp smart-click-analyzer/.eslintrc.json .)",
+      "Bash(cp smart-click-analyzer/.gitignore .)",
+      "Bash(cp -r smart-click-analyzer/.next .)",
+      "Bash(ls src/)",
+      "Bash(ls package.json)",
+      "Bash(shopt -s dotglob)",
+      "Bash(mv smart-click-analyzer/* .)",
+      "Bash(mv smart-click-analyzer/.eslintrc.json .)",
+      "Bash(mv smart-click-analyzer/.gitignore .)",
+      "Bash(mv smart-click-analyzer/eslint.config.mjs .)",
+      "Bash(npm install:*)",
+      "Bash(npx next:*)",
+      "Bash(nvm --version)",
+      "Bash(nvm list:*)",
+      "Bash(nvm ls:*)",
+      "Read(//c/Users/18482/AppData/Roaming/nvm//**)",
+      "Bash(nvm use:*)",
+      "Bash(curl:*)",
+      "Bash(npx kill-port:*)",
+      "Bash(lsof -ti:3000)",
+      "Bash(xargs kill:*)",
+      "Bash(netstat -ano)",
+      "Bash(notepad:*)",
+      "Bash(git init:*)",
+      "Bash(git config:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}

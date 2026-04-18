@@ -1,0 +1,7 @@
+{
+  "model": "claude-sonnet-4-20250514",
+  "maxOutputTokens": 4096,
+  "disableAutoMemory": true,
+  "backgroundTasks": false,
+  "mcpServers": []
+}
